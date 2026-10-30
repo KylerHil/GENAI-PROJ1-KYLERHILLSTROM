@@ -1,0 +1,3 @@
+aa5c346d8980d89c126bd20001048d243b0c4056
+(was 53909de before a 2026-09-29 commit-message-only rewrite; tree and dates identical)
+uncommitted at launch:  M results/baseline/eval_log.csv  M results/baseline/train_log.csv  M results/baseline/train_stdout.log ?? results/ablation_no_pos_emb/ 

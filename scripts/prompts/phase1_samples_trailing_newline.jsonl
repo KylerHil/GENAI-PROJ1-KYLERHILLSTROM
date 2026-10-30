@@ -1,0 +1,6 @@
+{"id": "read_file", "prompt": "import os\n\n\ndef read_file(path):\n    \"\"\"Return the contents of the file at *path* as a string.\"\"\"\n"}
+{"id": "stack_class", "prompt": "class Stack:\n    \"\"\"A simple LIFO stack.\"\"\"\n\n    def __init__(self):\n"}
+{"id": "fibonacci", "prompt": "def fibonacci(n):\n    \"\"\"Return the n-th Fibonacci number.\"\"\"\n"}
+{"id": "django_model", "prompt": "from django.db import models\n\n\nclass Article(models.Model):\n"}
+{"id": "fetch_json", "prompt": "import requests\n\n\ndef fetch_json(url, timeout=10):\n"}
+{"id": "long_indent", "prompt": "def parse_args(argv):\n    parser = argparse.ArgumentParser(description=\"Process some files.\")\n    parser.add_argument(\"paths\", nargs=\"+\")\n    parser.add_argument(\"--verbose\", action=\"store_true\")\n"}

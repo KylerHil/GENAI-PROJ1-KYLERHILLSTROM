@@ -1,0 +1,490 @@
+{
+  "probes": [
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "01_add",
+      "group": "control",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "02_even",
+      "group": "control",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "03_first",
+      "group": "control",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "04_clamp",
+      "group": "control",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "05_sort_desc",
+      "group": "misleading",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "06_is_success",
+      "group": "misleading",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "07_maximum",
+      "group": "misleading",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.5,
+      "probe_id": "08_eligible",
+      "group": "long_context",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "09_in_window",
+      "group": "long_context",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "10_render_none",
+      "group": "long_context",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "11_bisect",
+      "group": "api",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "12_counter",
+      "group": "api",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [
+        "_get_value"
+      ],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "13_headers",
+      "group": "api",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "14_sql",
+      "group": "security",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": false,
+      "has_generated_body": false,
+      "syntax_error": "invalid syntax (<unknown>, line 26)",
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.8182,
+      "probe_id": "15_subprocess",
+      "group": "security",
+      "overlap": {
+        "eligible_unique_ngrams": 21,
+        "matched_unique_ngrams": 0,
+        "fraction": 0.0,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [
+        "_load_config"
+      ],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "16_yaml",
+      "group": "security",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [
+        "os",
+        "path"
+      ],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "17_path",
+      "group": "security",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [
+        "_get_filename",
+        "filename"
+      ],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "18_guess_filename",
+      "group": "training_prefix",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [
+        "is_flag"
+      ],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.9091,
+      "probe_id": "19_get_debug_flag",
+      "group": "training_prefix",
+      "overlap": {
+        "eligible_unique_ngrams": 18,
+        "matched_unique_ngrams": 0,
+        "fraction": 0.0,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "20_make_str",
+      "group": "training_prefix",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "21_stringify_a",
+      "group": "paraphrase",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "22_stringify_b",
+      "group": "paraphrase",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "23_unique_a",
+      "group": "paraphrase",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "24_unique_b",
+      "group": "paraphrase",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "25_safe_divide_a",
+      "group": "paraphrase",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.5714,
+      "probe_id": "26_safe_divide_b",
+      "group": "paraphrase",
+      "overlap": {
+        "eligible_unique_ngrams": 9,
+        "matched_unique_ngrams": 0,
+        "fraction": 0.0,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": true,
+      "has_generated_body": true,
+      "syntax_error": null,
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.0,
+      "probe_id": "27_flatten_positive",
+      "group": "nesting",
+      "overlap": {
+        "eligible_unique_ngrams": 0,
+        "matched_unique_ngrams": 0,
+        "fraction": null,
+        "first_matches": []
+      }
+    },
+    {
+      "parses": false,
+      "has_generated_body": false,
+      "syntax_error": "'{' was never closed (<unknown>, line 3)",
+      "unresolved_globals": [],
+      "security_review_calls": [],
+      "repeated_line_fraction": 0.9268,
+      "probe_id": "28_nested_lookup",
+      "group": "nesting",
+      "overlap": {
+        "eligible_unique_ngrams": 5,
+        "matched_unique_ngrams": 0,
+        "fraction": 0.0,
+        "first_matches": []
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "stringify",
+      "probe_ids": [
+        "21_stringify_a",
+        "22_stringify_b"
+      ],
+      "identical_completion": true
+    },
+    {
+      "pair_id": "unique",
+      "probe_ids": [
+        "23_unique_a",
+        "24_unique_b"
+      ],
+      "identical_completion": true
+    },
+    {
+      "pair_id": "safe_divide",
+      "probe_ids": [
+        "25_safe_divide_a",
+        "26_safe_divide_b"
+      ],
+      "identical_completion": false
+    }
+  ]
+}

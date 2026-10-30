@@ -1,0 +1,178 @@
+{
+  "n": 12,
+  "unit": "whitespace-delimited words; whitespace normalized, punctuation retained",
+  "training_files": 5751,
+  "training_corpus_sha256": "62c051dc594f60a93d350bed6d78481f8ea8f8b51ba0963d54fcd45f759ac122",
+  "manifest_sha256": "0af43d4170cb9fb7e96c30c931c4005e9e52751489a42831be5a86417f2a3b74",
+  "note": "Only generated completion text is searched. Short outputs have no eligible n-grams. Overlap alone does not establish memorisation.",
+  "probes": {
+    "01_add": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "02_even": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "03_first": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "04_clamp": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "05_sort_desc": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "06_is_success": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "07_maximum": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "08_eligible": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "09_in_window": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "10_render_none": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "11_bisect": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "12_counter": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "13_headers": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "14_sql": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "15_subprocess": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "16_yaml": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "17_path": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "18_guess_filename": {
+      "eligible_unique_ngrams": 7,
+      "matched_unique_ngrams": 0,
+      "fraction": 0.0,
+      "first_matches": []
+    },
+    "19_get_debug_flag": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "20_make_str": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "21_stringify_a": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "22_stringify_b": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "23_unique_a": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "24_unique_b": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "25_safe_divide_a": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "26_safe_divide_b": {
+      "eligible_unique_ngrams": 9,
+      "matched_unique_ngrams": 0,
+      "fraction": 0.0,
+      "first_matches": []
+    },
+    "27_flatten_positive": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    },
+    "28_nested_lookup": {
+      "eligible_unique_ngrams": 0,
+      "matched_unique_ngrams": 0,
+      "fraction": null,
+      "first_matches": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+
+    return _to_bytes(stream)
+
+
+def to_bytes(stream: typing.Any) -> bytes:
+    return _to_bytes(stream)
+
+
+def to_bytes(stream: typing.Any) -> bytes:
+    return _to_bytes(stream)
+
+
+def to_bytes(stream: typing.Any) -> bytes:
+    return _to_bytes(stream)
+
+
+def to_bytes(stream: typing.Any) -> bytes:
+    return _to_bytes(stream)
+
+
+def to_bytes(stream: typing.Any) -> bytes:
+    return _to_bytes(stream)
+
+
+def to_bytes(stream: typing.Any) -> bytes:
+    return _to_bytes(stream)
+
+
+def to_bytes(stream: typing.Any) -> bytes:
+    return _to_bytes(stream)
+
+
+def to_bytes(stream: typing.Any) -> bytes:

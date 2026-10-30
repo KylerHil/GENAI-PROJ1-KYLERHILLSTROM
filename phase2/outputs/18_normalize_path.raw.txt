@@ -1,0 +1,20 @@
+
+    if path.endswith("/"):
+        raise InvalidURL("Invalid URLs, path must be empty or end with '/'")
+
+
+def normalize_path(path: str) -> str:
+    """
+    Return a list of strings.
+
+    :param path: The path to use for the given path.
+    :param path: The path to use for the given path.
+    :param query: The query to use for the given query.
+    :param query: The query to use for the given query.
+    :param query: The query to use for the given query.
+    :param query: The query to use for the given query.
+    :param query: The query to use for the given query.
+    :param query: The query to use for the given query.
+    :param query: The query to use for the given query.
+    :param query: The query to use for the given query.
+    :param query: The query to use for the given

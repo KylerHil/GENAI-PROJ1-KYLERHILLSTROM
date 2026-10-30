@@ -1,0 +1,13 @@
+
+        return self._list.get(key, default)
+
+    def get(self, key: str, default: typing.Any = None) -> typing.Any:
+        """
+        Return a header value. If multiple occurrences of the header occurrences of the header
+        occurrences of the header occurrences of the header occurrences of the header occurrences of the
+        header occurrences of the header occurrences of the header occurrences of the header occurrences of the
+        header occurrences of the header occurrences of the header occurrences of the header occurrences of the
+        header occurrences of the header occurrences of the header occurrences of the header occurrences of the
+        header occurrences of the header occurrences of the header occurrences of the header occurrences of the
+        header occurrences of the header occurrences of the header occurrences of the header occurrences of the header occurrences of the
+        header occurrences of the header occurrences of the header occurrences of

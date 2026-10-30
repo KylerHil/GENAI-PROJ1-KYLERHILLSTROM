@@ -1,0 +1,17 @@
+{
+  "cpython": "2abcf904b8dac8c999d2b3aac76681abb333798a",
+  "django": "249b13d6e93ee3164dee8ed1775395622a50c337",
+  "flask": "22d924701a6ae2e4cd01e9a15bbaf3946094af65",
+  "werkzeug": "6604c3b8784ecc7cf5ac0b7412d916989b4c7d45",
+  "jinja": "15206881c006c79667fe5154fe80c01c65410679",
+  "click": "8b19813f2bfca99f1018a587a8cf54fc959f2e5d",
+  "requests": "6e83187b8feb273ed4c6cdab5efd8d54901dfab3",
+  "sqlalchemy": "5b470bec3440c30f7d2d9cc49bcbc844aa304a99",
+  "aiohttp": "5e392ce0456f5235a4ee6ad46f0e806df2f15873",
+  "urllib3": "b1d30ab61fe0db8f11092805e8c5ac43e091064a",
+  "starlette": "2269e9a08c1edd3dfdea865710f40f84c857b623",
+  "fastapi": "95f8322ee1dcda7ceace7b1c4f6c9915b36d748f",
+  "pydantic": "001dea020e0809844e5b17666432c9135a976f46",
+  "rich": "6ac483cbea39cab124dfd3483bba70ffafb71050",
+  "httpx": "26d48e0634e6ee9cdc0533996db289ce4b430177"
+}

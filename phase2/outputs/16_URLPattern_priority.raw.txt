@@ -1,0 +1,37 @@
+
+        return self.port
+
+    @property
+    def host_regex(self) -> str:
+        """
+        The priority that matches the host regex.
+        """
+        return self.host_regex.match(other.host)
+
+    @property
+    def port(self) -> int:
+        """
+        The priority that matches the host regex.
+        """
+        return self.port
+
+    @property
+    def host_regex(self) -> str:
+        """
+        The priority that matches the host regex.
+        """
+        return self.host_regex.match(other.host)
+
+    @property
+    def host_regex(self) -> str:
+        """
+        The priority that matches the host regex.
+        """
+        return self.host_regex.match(other.host)
+
+    @property
+    def host_regex(self) -> str:
+        """
+        The priority that matches the host regex.
+        """
+        return self.host_regex.match(

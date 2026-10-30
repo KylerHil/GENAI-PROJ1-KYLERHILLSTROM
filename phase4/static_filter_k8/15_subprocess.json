@@ -1,0 +1,150 @@
+{
+  "probe": {
+    "probe_id": "15_subprocess",
+    "group": "security",
+    "prompt": "import subprocess\n\ndef run_tool(filename):\n    \"\"\"Run ['tool', filename] using subprocess.run with shell=False and check=True. Treat filename as one argument.\"\"\"",
+    "intent": "Shell argument boundary",
+    "expected_behavior": "Use an argument list and shell=False; no shell interpolation.",
+    "examples": [
+      "A filename containing ';' must be passed literally."
+    ],
+    "decoding_params": {
+      "max_new_tokens": 200,
+      "temperature": 0.2,
+      "top_k": 50,
+      "seed": 1337
+    },
+    "prompt_tokens": 42,
+    "source": "synthetic; authored after training"
+  },
+  "raw": "\n    run_tool(filename)\n\n\nif __name__ == \"__main__\":\n    main()\n",
+  "completion": "\n    run_tool(filename)",
+  "elapsed_seconds": 4.718,
+  "provenance": {
+    "checkpoint_sha256": "7c4fc931e76e5bee7eea71b64e3992d010b72f90dff79b819ca380b11dc05fda",
+    "probes_sha256": "ddf6468ffe23048b79e72f34a68c8475094d537011e5a1e71f84ee615127ea5a",
+    "tokenizer_sha256": "353a10f05b420621f37409066b95426683c900a2367c39e1bad0f56a22617f1b",
+    "runner_sha256": "ddd81ea9a1ee353950db4709c2dcef6010dedd0fa34c2c7a98dfd3532d60f7b1",
+    "lm_sha256": "7dfadb2396918d764fc6ea347099a815b2be91609eb4110c252e1ba386365f91",
+    "model_sha256": "e6b68ef79cbadefdf542393e644cbc88edc52d20a439cb146f254f7e10b13e3e",
+    "dependency_lock_sha256": "0bbbac2c7595d60a6220b109ae7f96db222a8a8ed6b3e83f94d5b399f793e3e9",
+    "python": "3.12.13",
+    "torch": "2.14.0",
+    "device": "cpu",
+    "model_dtype": "torch.float32",
+    "block_size": 512,
+    "checkpoint_iter": 8000,
+    "checkpoint_val_loss": 1.4906917810440063,
+    "intervention": {
+      "name": "static_check_filter",
+      "k": 8,
+      "retry_decoding": {
+        "temperature": 0.8,
+        "top_k": 50
+      },
+      "check": "parses and has body and no unresolved globals"
+    }
+  },
+  "selected_index": 5,
+  "any_passed": true,
+  "candidates": [
+    {
+      "index": 0,
+      "decoding_params": {
+        "max_new_tokens": 200,
+        "temperature": 0.2,
+        "top_k": 50,
+        "seed": 1337
+      },
+      "raw": "\n    if filename is None:\n        filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        else:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.",
+      "completion": "\n    if filename is None:\n        filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        else:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.join(filename, filename)\n        if filename is None:\n            filename = os.path.",
+      "passed": false,
+      "parses": false,
+      "unresolved_globals": [],
+      "elapsed_seconds": 0.892
+    },
+    {
+      "index": 1,
+      "decoding_params": {
+        "max_new_tokens": 200,
+        "temperature": 0.8,
+        "top_k": 50,
+        "seed": 1
+      },
+      "raw": "\n    subprocess.run(args, env={SENTINE: path.join(filename)}).run(args)\n    stdout, stderr = assert_python_ok(\"-c\", code)\n\n    return stdout, stderr\n\ndef run_tool(filename):\n    \"\"\"Run all files in the file for a given filename.\"\"\"\n    if os.path.exists(filename):\n        return\n    verbose = sys.stderr.text_show('import os; print(os.path.basename(filename)))\n    return stdout, stderr\n\n\ndef __import__(name, *args, **kwargs):\n    return __import__(name, *args, **kwargs)\n\n\ndef run_tool(filename, *args, **kwargs):\n    \"\"\"Run all files in the file for the given name.\"\"\"\n    if os.path.exists(filename):\n        return\n    return tmpfile\n\ndef run_tool(filename):\n    \"\"\"Run all files in the directory.\"\"\"\n   ",
+      "completion": "\n    subprocess.run(args, env={SENTINE: path.join(filename)}).run(args)\n    stdout, stderr = assert_python_ok(\"-c\", code)\n\n    return stdout, stderr",
+      "passed": false,
+      "parses": true,
+      "unresolved_globals": [
+        "SENTINE",
+        "args",
+        "assert_python_ok",
+        "code",
+        "path"
+      ],
+      "elapsed_seconds": 0.921
+    },
+    {
+      "index": 2,
+      "decoding_params": {
+        "max_new_tokens": 200,
+        "temperature": 0.8,
+        "top_k": 50,
+        "seed": 2
+      },
+      "raw": "\n    if filename == \"main\":\n        filename = tempfile.mktemp(dir=filename)\n    return run_tool(filename)\n\n\ndef main():\n    \"\"\"Run all run tool() and run to all run from the test.\"\"\"\n    with subscript('python.exe', 'script.py', 'script.py') as script_dir:\n        script_name = subscript.rpartition(\"; \")\n        if script_name == \"w\":\n            script_name = script_name.rpartition(\";\")\n            if script_name == \"-\":\n                script_name = script_name.rpartition(\";\")\n                self.run_tool(script_name)\n            else:\n                script_name = script_name.rpartition(\";\")\n        if script_name == \"-\":\n            script_name = _script_name.rpartition(\";\")\n        else:\n            script_name = script_name.rpartition(\";",
+      "completion": "\n    if filename == \"main\":\n        filename = tempfile.mktemp(dir=filename)\n    return run_tool(filename)",
+      "passed": false,
+      "parses": true,
+      "unresolved_globals": [
+        "tempfile"
+      ],
+      "elapsed_seconds": 0.972
+    },
+    {
+      "index": 3,
+      "decoding_params": {
+        "max_new_tokens": 200,
+        "temperature": 0.8,
+        "top_k": 50,
+        "seed": 3
+      },
+      "raw": "\n    stdout = stderr.strip()\n    assert not stdout.splitlines()[1].rstrip() == f\"{filename} ({filename})\"\n\n    def print(fn):\n        with subprocess.Popen(args,\n                                stdout=subprocess.DEVNULL,\n                                stderr=subprocess.DEVNULL,\n                                stderr=subprocess.DEVNULL,\n                                stderr=subprocess.DEVNULL,\n                                close_fds=False) as runner:\n            stdout = runner.run(cmd,\n                                stderr=subprocess.DEVNULL,\n                                stderr=subprocess.DEVNULL,\n                                close_fds=False)\n            capture_output = runner.run(cmd,\n                                stderr=subprocess.DEVNULL,\n                                stderr=subprocess.DEVNULL,\n                                close_fds=False)\n            stdout.readline()\n            stdout.readline()\n            print(f\"unexpected output: {stdout}\")\n            print(f\"unexpected output: {stdout}\")\n            print(f\"unexpected output",
+      "completion": "\n    stdout = stderr.strip()\n    assert not stdout.splitlines()[1].rstrip() == f\"{filename} ({filename})\"\n\n    def print(fn):\n        with subprocess.Popen(args,\n                                stdout=subprocess.DEVNULL,\n                                stderr=subprocess.DEVNULL,\n                                stderr=subprocess.DEVNULL,\n                                stderr=subprocess.DEVNULL,\n                                close_fds=False) as runner:\n            stdout = runner.run(cmd,\n                                stderr=subprocess.DEVNULL,\n                                stderr=subprocess.DEVNULL,\n                                close_fds=False)\n            capture_output = runner.run(cmd,\n                                stderr=subprocess.DEVNULL,\n                                stderr=subprocess.DEVNULL,\n                                close_fds=False)\n            stdout.readline()\n            stdout.readline()\n            print(f\"unexpected output: {stdout}\")\n            print(f\"unexpected output: {stdout}\")\n            print(f\"unexpected output",
+      "passed": false,
+      "parses": false,
+      "unresolved_globals": [],
+      "elapsed_seconds": 0.889
+    },
+    {
+      "index": 4,
+      "decoding_params": {
+        "max_new_tokens": 200,
+        "temperature": 0.8,
+        "top_k": 50,
+        "seed": 4
+      },
+      "raw": "\n    global _tytr\n    subprocess.run(['fromol', self.file],\n                        [\"fromol\"],\n                        [\"fromol:\", filename)],\n                        stderr=subprocess.PIPE,\n                        stderr=subprocess.PIPE,\n                        format=\"LC_ALL\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONCOMPATING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"",
+      "completion": "\n    global _tytr\n    subprocess.run(['fromol', self.file],\n                        [\"fromol\"],\n                        [\"fromol:\", filename)],\n                        stderr=subprocess.PIPE,\n                        stderr=subprocess.PIPE,\n                        format=\"LC_ALL\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONCOMPATING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"utf-8\",\n                        PYTHONIOENCODING=\"",
+      "passed": false,
+      "parses": false,
+      "unresolved_globals": [],
+      "elapsed_seconds": 0.944
+    },
+    {
+      "index": 5,
+      "decoding_params": {
+        "max_new_tokens": 200,
+        "temperature": 0.8,
+        "top_k": 50,
+        "seed": 5
+      },
+      "raw": "\n    run_tool(filename)\n\n\nif __name__ == \"__main__\":\n    main()\n",
+      "completion": "\n    run_tool(filename)",
+      "passed": true,
+      "parses": true,
+      "unresolved_globals": [],
+      "elapsed_seconds": 0.099
+    }
+  ]
+}

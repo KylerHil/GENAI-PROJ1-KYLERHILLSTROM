@@ -1,0 +1,34 @@
+
+        return self._content
+
+    @property
+    def content(self) -> str | None:
+        """
+        Return the content of the content.
+
+        If the content is a string, it will be a string like "utf-8"
+        """
+        return self._content
+
+    @content.setter
+    def content(self, value: str | None) -> None:
+        self._content = value
+
+    @content.setter
+    def content(self, value: str | None) -> None:
+        self._content = value
+
+    @content.setter
+    def content(self, value: str | None) -> None:
+        self._content = value
+
+    @content.setter
+    def content(self, value: str | None) -> None:
+        self._content = value
+
+    @content.setter
+    def content(self, value: str | None) -> None:
+        self._content = value
+
+    @content.setter
+    def content(self, value: str |

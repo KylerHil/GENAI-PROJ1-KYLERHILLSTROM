@@ -1,0 +1,3 @@
+e873d0240dd44daf351a8a6fd4863612bba781a2
+(was d1879d0 before a 2026-09-29 commit-message-only rewrite; tree and dates identical)
+dirty working tree at launch (4 changed paths); commit Phase 1 code to pin exactly

@@ -1,0 +1,128 @@
+{
+  "sources": {
+    "cpython": "2abcf904b8dac8c999d2b3aac76681abb333798a",
+    "django": "249b13d6e93ee3164dee8ed1775395622a50c337",
+    "flask": "22d924701a6ae2e4cd01e9a15bbaf3946094af65",
+    "werkzeug": "6604c3b8784ecc7cf5ac0b7412d916989b4c7d45",
+    "jinja": "15206881c006c79667fe5154fe80c01c65410679",
+    "click": "8b19813f2bfca99f1018a587a8cf54fc959f2e5d",
+    "requests": "6e83187b8feb273ed4c6cdab5efd8d54901dfab3",
+    "sqlalchemy": "5b470bec3440c30f7d2d9cc49bcbc844aa304a99",
+    "aiohttp": "5e392ce0456f5235a4ee6ad46f0e806df2f15873",
+    "urllib3": "b1d30ab61fe0db8f11092805e8c5ac43e091064a",
+    "starlette": "2269e9a08c1edd3dfdea865710f40f84c857b623",
+    "fastapi": "95f8322ee1dcda7ceace7b1c4f6c9915b36d748f",
+    "pydantic": "001dea020e0809844e5b17666432c9135a976f46",
+    "rich": "6ac483cbea39cab124dfd3483bba70ffafb71050",
+    "httpx": "26d48e0634e6ee9cdc0533996db289ce4b430177"
+  },
+  "splits": {
+    "train": {
+      "files": 5751,
+      "bytes": 82918998,
+      "tokens": 22065336
+    },
+    "val": {
+      "files": 321,
+      "bytes": 4813566,
+      "tokens": 1288571
+    }
+  },
+  "drops": {
+    "too_short": 1118,
+    "long_line": 14,
+    "not_utf8": 3,
+    "ast_parse_failed": 5,
+    "exact_dup": 29
+  },
+  "by_repo": {
+    "cpython": {
+      "dropped:too_short": 139,
+      "dropped:long_line": 2,
+      "dropped:not_utf8": 3,
+      "dropped:ast_parse_failed": 2,
+      "train": 1421,
+      "dropped:exact_dup": 1,
+      "val": 76
+    },
+    "django": {
+      "dropped:too_short": 751,
+      "dropped:ast_parse_failed": 1,
+      "train": 2026,
+      "val": 122,
+      "dropped:exact_dup": 14
+    },
+    "flask": {
+      "dropped:too_short": 13,
+      "val": 2,
+      "train": 67
+    },
+    "werkzeug": {
+      "dropped:too_short": 14,
+      "train": 115,
+      "val": 8
+    },
+    "jinja": {
+      "dropped:too_short": 3,
+      "train": 52,
+      "val": 2
+    },
+    "click": {
+      "dropped:too_short": 3,
+      "train": 72,
+      "val": 3
+    },
+    "requests": {
+      "dropped:too_short": 1,
+      "train": 31,
+      "val": 3
+    },
+    "sqlalchemy": {
+      "dropped:too_short": 28,
+      "dropped:ast_parse_failed": 2,
+      "train": 606,
+      "val": 37
+    },
+    "aiohttp": {
+      "dropped:too_short": 2,
+      "dropped:long_line": 1,
+      "train": 158,
+      "val": 4,
+      "dropped:exact_dup": 1
+    },
+    "urllib3": {
+      "dropped:too_short": 5,
+      "train": 70,
+      "val": 5
+    },
+    "starlette": {
+      "dropped:too_short": 4,
+      "train": 75,
+      "val": 5
+    },
+    "fastapi": {
+      "dropped:too_short": 116,
+      "train": 536,
+      "val": 22,
+      "dropped:exact_dup": 1
+    },
+    "pydantic": {
+      "dropped:too_short": 28,
+      "train": 337,
+      "val": 22,
+      "dropped:exact_dup": 12
+    },
+    "rich": {
+      "dropped:too_short": 6,
+      "dropped:long_line": 11,
+      "train": 185,
+      "val": 10
+    },
+    "httpx": {
+      "heldout": 55,
+      "dropped:too_short": 5
+    }
+  },
+  "vocab_size": 8192,
+  "python": "3.12.13"
+}

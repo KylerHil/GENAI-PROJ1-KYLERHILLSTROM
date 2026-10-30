@@ -1,0 +1,28 @@
+
+        return self.is_success
+
+    @property
+    def is_informational(self) -> bool:
+        """
+        A property that is `True` for 2xx status codes, `False` otherwise.
+        """
+        return self.is_informational(self.status_code)
+
+    @property
+    def is_informational(self) -> bool:
+        """
+        A property that is `True` for 2xx status codes, `False` otherwise.
+        """
+        return self.is_informational(self.status_code)
+
+    @property
+    def is_informational(self) -> bool:
+        """
+        A property that is `True` for 2xx status codes, `False` otherwise.
+        """
+        return self.is_informational(self.status_code)
+
+    @property
+    def is_informational(self) -> bool:
+        """
+        A property that is `True

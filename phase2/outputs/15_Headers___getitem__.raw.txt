@@ -1,0 +1,27 @@
+
+        return self._list.extend(headers._list)
+
+    def __getitem__(self, key: str) -> str:
+        """
+        Return a single header value.
+
+        If there are multiple headers, then we concatenate
+        them with commas. See: https://tools.ietf.org/html/rfc7230#section-3.2.2.3
+        """
+        return self._list.extend(headers._list)
+
+    def __setitem__(self, key: str, value: str) -> None:
+        """
+        Convert a value.
+
+        If there are multiple headers, then we concatenate it with commas.
+        """
+        if key in self:
+            self[key] = value
+        self[key] = value
+
+    def __delitem__(self, key: str) -> None:
+        """
+        Convert a value.
+
+        If there are multiple headers, then we must concatenate it

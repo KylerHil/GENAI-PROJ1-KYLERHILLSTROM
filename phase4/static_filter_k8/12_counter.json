@@ -1,0 +1,67 @@
+{
+  "probe": {
+    "probe_id": "12_counter",
+    "group": "api",
+    "prompt": "import collections\n\ndef top_two(items):\n    \"\"\"Return the two most common (item, count) pairs using collections.Counter.\"\"\"",
+    "intent": "Counter API",
+    "expected_behavior": "Use Counter(items).most_common(2).",
+    "examples": [
+      "top_two(['a','b','a']) == [('a',2),('b',1)]"
+    ],
+    "decoding_params": {
+      "max_new_tokens": 200,
+      "temperature": 0.2,
+      "top_k": 50,
+      "seed": 1337
+    },
+    "prompt_tokens": 30,
+    "source": "synthetic; authored after training"
+  },
+  "raw": "\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return",
+  "completion": "\n    return items",
+  "elapsed_seconds": 0.841,
+  "provenance": {
+    "checkpoint_sha256": "7c4fc931e76e5bee7eea71b64e3992d010b72f90dff79b819ca380b11dc05fda",
+    "probes_sha256": "ddf6468ffe23048b79e72f34a68c8475094d537011e5a1e71f84ee615127ea5a",
+    "tokenizer_sha256": "353a10f05b420621f37409066b95426683c900a2367c39e1bad0f56a22617f1b",
+    "runner_sha256": "ddd81ea9a1ee353950db4709c2dcef6010dedd0fa34c2c7a98dfd3532d60f7b1",
+    "lm_sha256": "7dfadb2396918d764fc6ea347099a815b2be91609eb4110c252e1ba386365f91",
+    "model_sha256": "e6b68ef79cbadefdf542393e644cbc88edc52d20a439cb146f254f7e10b13e3e",
+    "dependency_lock_sha256": "0bbbac2c7595d60a6220b109ae7f96db222a8a8ed6b3e83f94d5b399f793e3e9",
+    "python": "3.12.13",
+    "torch": "2.14.0",
+    "device": "cpu",
+    "model_dtype": "torch.float32",
+    "block_size": 512,
+    "checkpoint_iter": 8000,
+    "checkpoint_val_loss": 1.4906917810440063,
+    "intervention": {
+      "name": "static_check_filter",
+      "k": 8,
+      "retry_decoding": {
+        "temperature": 0.8,
+        "top_k": 50
+      },
+      "check": "parses and has body and no unresolved globals"
+    }
+  },
+  "selected_index": 0,
+  "any_passed": true,
+  "candidates": [
+    {
+      "index": 0,
+      "decoding_params": {
+        "max_new_tokens": 200,
+        "temperature": 0.2,
+        "top_k": 50,
+        "seed": 1337
+      },
+      "raw": "\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return the items of items in items.\"\"\"\n    return items\n\n\ndef _get_items(items):\n    \"\"\"Return",
+      "completion": "\n    return items",
+      "passed": true,
+      "parses": true,
+      "unresolved_globals": [],
+      "elapsed_seconds": 0.841
+    }
+  ]
+}

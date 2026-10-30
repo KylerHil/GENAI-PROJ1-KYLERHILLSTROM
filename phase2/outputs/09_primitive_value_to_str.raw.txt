@@ -1,0 +1,41 @@
+
+    return str(value)
+
+
+def _get_default_value(value: PrimitiveData) -> str:
+    """
+    Get a default value.
+
+    This is a valid value.
+    """
+    return str(value)
+
+
+def _get_default_value(value: PrimitiveData) -> str:
+    """
+    Get a default value.
+    """
+    return str(value)
+
+
+def _get_default_value(value: PrimitiveData) -> str:
+    """
+    Get a default value.
+    """
+    return str(value)
+
+
+def _get_default_value(value: PrimitiveData) -> str:
+    """
+    Get a default value.
+    """
+    return str(value)
+
+
+def _get_default_value(value: PrimitiveData) -> str:
+    """
+    Get a default value.
+    """
+    return str(value)
+
+

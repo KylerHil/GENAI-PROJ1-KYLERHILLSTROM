@@ -1,0 +1,29 @@
+
+    if url.scheme == "https":
+        return False
+
+    return _same_origin(url)
+
+
+def _is_https_redirect(url: URL) -> bool:
+    """
+    Return True if the given URLs share the same origin.
+    """
+    return _same_origin(url) is None and _same_origin(url) is None
+
+
+def _is_https_redirect(url: URL) -> bool:
+    """
+    Return True if the given URLs share the same origin.
+    """
+    return _is_https_redirect(url) is None and _is_https_redirect(url)
+
+
+def _is_https_redirect(url: URL) -> bool:
+    """
+    Return True if the given URLs share the same origin.
+    """
+    return _is_https_redirect(url) is None and _is_https_redirect(url)
+
+
+def _is_https

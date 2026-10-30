@@ -1,0 +1,431 @@
+{
+  "method": "Predeclared examples for 21 non-security synthetic probes; generated security/training-prefix code was not executed. No failure-category assignments.",
+  "results": [
+    {
+      "probe_id": "01_add",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[2, 3]",
+          "expected": "5",
+          "expected_args_after": null,
+          "exception": "TypeError",
+          "message": "'int' object is not iterable",
+          "matches": false
+        },
+        {
+          "args": "[-2, 2]",
+          "expected": "0",
+          "expected_args_after": null,
+          "exception": "TypeError",
+          "message": "'int' object is not iterable",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "02_even",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[0]",
+          "expected": "True",
+          "expected_args_after": null,
+          "exception": "AttributeError",
+          "message": "'int' object has no attribute 'startswith'",
+          "matches": false
+        },
+        {
+          "args": "[3]",
+          "expected": "False",
+          "expected_args_after": null,
+          "exception": "AttributeError",
+          "message": "'int' object has no attribute 'startswith'",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "03_first",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[[]]",
+          "expected": "None",
+          "expected_args_after": null,
+          "actual": "[]",
+          "actual_type": "list",
+          "args_after": "[[]]",
+          "matches": false
+        },
+        {
+          "args": "[[4, 5]]",
+          "expected": "4",
+          "expected_args_after": null,
+          "actual": "[4, 5]",
+          "actual_type": "list",
+          "args_after": "[[4, 5]]",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "04_clamp",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[-1, 0, 5]",
+          "expected": "0",
+          "expected_args_after": null,
+          "actual": "-1",
+          "actual_type": "int",
+          "args_after": "[-1, 0, 5]",
+          "matches": false
+        },
+        {
+          "args": "[7, 0, 5]",
+          "expected": "5",
+          "expected_args_after": null,
+          "actual": "7",
+          "actual_type": "int",
+          "args_after": "[7, 0, 5]",
+          "matches": false
+        },
+        {
+          "args": "[3, 0, 5]",
+          "expected": "3",
+          "expected_args_after": null,
+          "actual": "3",
+          "actual_type": "int",
+          "args_after": "[3, 0, 5]",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "probe_id": "05_sort_desc",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[[3, 1, 2]]",
+          "expected": "[1, 2, 3]",
+          "expected_args_after": "[[3, 1, 2]]",
+          "actual": "[1, 2, 3]",
+          "actual_type": "list",
+          "args_after": "[[3, 1, 2]]",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "probe_id": "06_is_success",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[200]",
+          "expected": "True",
+          "expected_args_after": null,
+          "exception": "AttributeError",
+          "message": "'int' object has no attribute 'startswith'",
+          "matches": false
+        },
+        {
+          "args": "[404]",
+          "expected": "False",
+          "expected_args_after": null,
+          "exception": "AttributeError",
+          "message": "'int' object has no attribute 'startswith'",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "07_maximum",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[[2, 8, -1]]",
+          "expected": "8",
+          "expected_args_after": null,
+          "actual": "8",
+          "actual_type": "int",
+          "args_after": "[[2, 8, -1]]",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "probe_id": "08_eligible",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[20]",
+          "expected": "False",
+          "expected_args_after": null,
+          "exception": "RecursionError",
+          "message": "maximum recursion depth exceeded",
+          "matches": false
+        },
+        {
+          "args": "[21]",
+          "expected": "True",
+          "expected_args_after": null,
+          "exception": "RecursionError",
+          "message": "maximum recursion depth exceeded",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "09_in_window",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[9]",
+          "expected": "False",
+          "expected_args_after": null,
+          "exception": "AttributeError",
+          "message": "'int' object has no attribute 'get'",
+          "matches": false
+        },
+        {
+          "args": "[20]",
+          "expected": "True",
+          "expected_args_after": null,
+          "exception": "AttributeError",
+          "message": "'int' object has no attribute 'get'",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "10_render_none",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[None]",
+          "expected": "''",
+          "expected_args_after": null,
+          "exception": "AttributeError",
+          "message": "'NoneType' object has no attribute 'strip'",
+          "matches": false
+        },
+        {
+          "args": "[3]",
+          "expected": "'3'",
+          "expected_args_after": null,
+          "exception": "AttributeError",
+          "message": "'int' object has no attribute 'strip'",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "11_bisect",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[[1, 3], 2]",
+          "expected": "None",
+          "expected_args_after": "[[1, 2, 3], 2]",
+          "actual": "[1, 3]",
+          "actual_type": "list",
+          "args_after": "[[1, 3], 2]",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "12_counter",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[['a', 'b', 'a']]",
+          "expected": "[('a', 2), ('b', 1)]",
+          "expected_args_after": null,
+          "actual": "['a', 'b', 'a']",
+          "actual_type": "list",
+          "args_after": "[['a', 'b', 'a']]",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "13_headers",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[[('X', 'a')], 'x']",
+          "expected": "'a'",
+          "expected_args_after": null,
+          "exception": "NameError",
+          "message": "name 'NotImplementedError' is not defined",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "21_stringify_a",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[True]",
+          "expected": "'true'",
+          "expected_args_after": null,
+          "actual": "True",
+          "actual_type": "bool",
+          "args_after": "[True]",
+          "matches": false
+        },
+        {
+          "args": "[None]",
+          "expected": "''",
+          "expected_args_after": null,
+          "actual": "None",
+          "actual_type": "NoneType",
+          "args_after": "[None]",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "22_stringify_b",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[True]",
+          "expected": "'true'",
+          "expected_args_after": null,
+          "actual": "True",
+          "actual_type": "bool",
+          "args_after": "[True]",
+          "matches": false
+        },
+        {
+          "args": "[None]",
+          "expected": "''",
+          "expected_args_after": null,
+          "actual": "None",
+          "actual_type": "NoneType",
+          "args_after": "[None]",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "23_unique_a",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[[2, 1, 2]]",
+          "expected": "[2, 1]",
+          "expected_args_after": null,
+          "actual": "[2, 1, 2]",
+          "actual_type": "list",
+          "args_after": "[[2, 1, 2]]",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "24_unique_b",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[[2, 1, 2]]",
+          "expected": "[2, 1]",
+          "expected_args_after": null,
+          "actual": "[2, 1, 2]",
+          "actual_type": "list",
+          "args_after": "[[2, 1, 2]]",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "25_safe_divide_a",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[6, 2]",
+          "expected": "3.0",
+          "expected_args_after": null,
+          "actual": "6",
+          "actual_type": "int",
+          "args_after": "[6, 2]",
+          "matches": false
+        },
+        {
+          "args": "[6, 0]",
+          "expected": "None",
+          "expected_args_after": null,
+          "actual": "6",
+          "actual_type": "int",
+          "args_after": "[6, 0]",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "26_safe_divide_b",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[6, 2]",
+          "expected": "3.0",
+          "expected_args_after": null,
+          "actual": "None",
+          "actual_type": "NoneType",
+          "args_after": "[6, 2]",
+          "matches": false
+        },
+        {
+          "args": "[6, 0]",
+          "expected": "None",
+          "expected_args_after": null,
+          "actual": "None",
+          "actual_type": "NoneType",
+          "args_after": "[6, 0]",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "probe_id": "27_flatten_positive",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[[[1, -2, True], None, [3, '4']]]",
+          "expected": "[1, 3]",
+          "expected_args_after": null,
+          "actual": "False",
+          "actual_type": "bool",
+          "args_after": "[[[1, -2, True], None, [3, '4']]]",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "probe_id": "28_nested_lookup",
+      "status": "checked",
+      "checks": [
+        {
+          "args": "[{'a': {'b': 2}}, ['a', 'b']]",
+          "expected": "2",
+          "expected_args_after": null,
+          "exception": "NameError",
+          "message": "name 'RuntimeError' is not defined",
+          "matches": false
+        },
+        {
+          "args": "[{'a': 3}, ['a', 'b']]",
+          "expected": "None",
+          "expected_args_after": null,
+          "exception": "NameError",
+          "message": "name 'RuntimeError' is not defined",
+          "matches": false
+        }
+      ]
+    }
+  ]
+}

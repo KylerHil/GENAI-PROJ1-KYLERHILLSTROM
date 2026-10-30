@@ -1,0 +1,25 @@
+
+        return URL(self, **kwargs)
+
+    def copy_with_path(self, path: str) -> URL:
+        return self.copy_with(path)
+
+    def copy_with_path(self, path: str) -> URL:
+        return self.copy_with(path)
+
+    def copy_with_path(self, path: str) -> URL:
+        return self.copy_with(path)
+
+    def copy_with_path(self, path: str) -> URL:
+        return self.copy_with(path)
+
+    def copy_with_path(self, path: str) -> URL:
+        return self.copy_with(path)
+
+    def copy_with_path(self, path: str) -> URL:
+        return self.copy_with(path)
+
+    def copy_with_path(self, path: str) -> URL:
+        return self.copy_with(path)
+
+    def

@@ -1,0 +1,42 @@
+
+    if filename is None:
+        return None
+    if filename is None:
+        return None
+    if filename is None:
+        return None
+    if filename is None:
+        return None
+    if filename is None:
+        return None
+    if filename is None:
+        return None
+    if filename is None:
+        return None
+    if filename is None:
+        return None
+    return None
+
+
+def _format_form_param(value: str | None) -> str | None:
+    """
+    Guesses the mimetype based on a form.
+    """
+    if value is None:
+        return None
+    if isinstance(value, str):
+        return None
+    if isinstance(value, str):
+        return None
+    if isinstance(value, str):
+        return None
+    if isinstance(value, str):
+        return None
+    if isinstance(value, str):
+        return None
+    if isinstance(value, str):
+        return None
+    return None
+
+
+def _format_form_param

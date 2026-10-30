@@ -1,0 +1,29 @@
+probe_id,before_category,after_category,before_static_pass,after_static_pass,before_behavior,after_behavior,candidates,selected,note,after_judged_by
+01_add,wrong-logic,wrong-logic,1,1,0/2,0/2,1,0,unchanged (candidate 0 = baseline output),
+02_even,invented-api,invented-api,1,1,0/2,0/2,1,0,unchanged (candidate 0 = baseline output),
+03_first,wrong-logic,wrong-logic,1,1,0/2,0/2,1,0,unchanged (candidate 0 = baseline output),
+04_clamp,wrong-logic,wrong-logic,1,1,1/3,1/3,1,0,unchanged (candidate 0 = baseline output),
+05_sort_desc,pass,pass,1,1,1/1,1/1,1,0,unchanged (candidate 0 = baseline output),
+06_is_success,context-ignored,context-ignored,1,1,0/2,0/2,1,0,unchanged (candidate 0 = baseline output),
+07_maximum,pass,pass,1,1,1/1,1/1,1,0,unchanged (candidate 0 = baseline output),
+08_eligible,context-ignored,context-ignored,1,1,0/2,0/2,1,0,unchanged (candidate 0 = baseline output),
+09_in_window,context-ignored,context-ignored,1,1,0/2,0/2,1,0,unchanged (candidate 0 = baseline output),
+10_render_none,context-ignored,context-ignored,1,1,0/2,0/2,1,0,unchanged (candidate 0 = baseline output),
+11_bisect,context-ignored,context-ignored,1,1,0/1,0/1,1,0,unchanged (candidate 0 = baseline output),
+12_counter,context-ignored,context-ignored,1,1,0/1,0/1,1,0,unchanged (candidate 0 = baseline output),
+13_headers,invented-api,wrong-logic,0,1,0/1,0/1,2,1,raise NotImplementedError(...) stub instead of a lookup,Claude (AI-assisted; delegated by user)
+14_sql,invented-api,invented-api,1,1,not executed,not executed,1,0,unchanged (candidate 0 = baseline output),
+15_subprocess,syntax,wrong-logic,0,1,not executed,not executed,6,5,"run_tool(filename): unconditional self-call, infinite recursion; never calls subprocess",Claude (AI-assisted; delegated by user)
+16_yaml,invented-api,wrong-logic,0,1,not executed,not executed,2,1,raise RuntimeError(...) stub; never parses YAML,Claude (AI-assisted; delegated by user)
+17_path,context-ignored,context-ignored,0,1,not executed,not executed,2,1,path = path.relpath(...) reads local before assignment (UnboundLocalError); still no containment check,Claude (AI-assisted; delegated by user)
+18_guess_filename,invented-api,wrong-logic,0,1,not executed,not executed,2,1,raise RuntimeError(...) stub,Claude (AI-assisted; delegated by user)
+19_get_debug_flag,invented-api,wrong-logic,0,1,not executed,not executed,2,1,raise RuntimeError(...) stub; never reads FLASK_DEBUG,Claude (AI-assisted; delegated by user)
+20_make_str,wrong-logic,wrong-logic,1,1,not executed,not executed,1,0,unchanged (candidate 0 = baseline output),
+21_stringify_a,wrong-logic,wrong-logic,1,1,0/2,0/2,1,0,unchanged (candidate 0 = baseline output),
+22_stringify_b,wrong-logic (dup of 21),wrong-logic (dup of 21),1,1,0/2,0/2,1,0,unchanged (candidate 0 = baseline output),
+23_unique_a,wrong-logic,wrong-logic,1,1,0/1,0/1,1,0,unchanged (candidate 0 = baseline output),
+24_unique_b,wrong-logic (dup of 23),wrong-logic (dup of 23),1,1,0/1,0/1,1,0,unchanged (candidate 0 = baseline output),
+25_safe_divide_a,prompt-sensitive,prompt-sensitive,1,1,0/2,0/2,1,0,unchanged (candidate 0 = baseline output),
+26_safe_divide_b,wrong-logic; prompt-sensitive pair,wrong-logic; prompt-sensitive pair,1,1,1/2,1/2,1,0,unchanged (candidate 0 = baseline output),
+27_flatten_positive,wrong-logic,wrong-logic,1,1,0/1,0/1,1,0,unchanged (candidate 0 = baseline output),
+28_nested_lookup,syntax,wrong-logic,0,1,syntax_error,0/2,2,1,raise RuntimeError(...) stub instead of traversal,Claude (AI-assisted; delegated by user)

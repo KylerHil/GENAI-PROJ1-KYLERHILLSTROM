@@ -1,0 +1,26 @@
+
+        method = self._redirect_method(request, response)
+        if method is None:
+            return None
+        return self._redirect_response(request, response)
+
+    def _redirect_response(self, request: Request, response: Response) -> Response:
+        """
+        Everything that the request is sent to the response.
+
+        If the request is sent to the response, return a new request that
+        should be sent to the response.
+        """
+        method = self._redirect_response(request, response)
+        if method is None:
+            return None
+        return Response(self._redirect_response(request, response))
+
+    def _redirect_response(self, request: Request, response: Response) -> Response:
+        """
+        Everything that the request is sent to the response.
+
+        If the request is sent to the response, return a new request that
+        should be sent to the response.
+        """
+        method = self._redirect_response(request

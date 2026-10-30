@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# large/generated artifacts (rebuilt by scripts)
+data/raw/
+data/processed/*.bin
+data/processed/tokenizer.json
+results/**/*.pt
+/out*/
+

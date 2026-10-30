@@ -1,0 +1,34 @@
+
+    if isinstance(value, str):
+        return value
+    return value
+
+
+def _normalize_header_value(value: str | bytes, encoding: str | None = None) -> str | None:
+    """
+    Coerce a header value.
+    """
+    if isinstance(value, str):
+        return value
+    return value
+
+
+def _normalize_header_value(value: str | bytes, encoding: str | None = None) -> str | None:
+    """
+    Coerce a header value.
+    """
+    if isinstance(value, str):
+        return value
+    return value
+
+
+def _normalize_header_value(value: str | bytes, encoding: str | None = None) -> str | None:
+    """
+    Coerce a header value.
+    """
+    if isinstance(value, str):
+        return value
+    return value
+
+
+def _normalize_header_value(value: str | bytes, encoding: str | None = None)

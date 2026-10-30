@@ -1,0 +1,13 @@
+[project]
+name = "cs5090-project1"
+version = "0.1.0"
+description = "Small code LM (nanoGPT) — build, use, break, improve"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "torch",
+  "numpy",
+  "tokenizers",
+  "pyyaml",
+  "matplotlib",
+  "tqdm",
+]

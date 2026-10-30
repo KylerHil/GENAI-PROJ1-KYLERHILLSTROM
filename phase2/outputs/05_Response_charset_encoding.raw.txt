@@ -1,0 +1,35 @@
+
+        return self._charset
+
+    @charset.setter
+    def charset_encoding(self, value: str) -> None:
+        """
+        Set the encoding to use for decoding the byte content.
+        """
+        self._charset = value
+
+    @charset.setter
+    def charset_encoding(self, value: str) -> None:
+        """
+        Set the encoding to use for decoding the byte content.
+        """
+        self._charset = value
+
+    @charset.setter
+    def charset_encoding(self, value: str) -> None:
+        """
+        Set the encoding to use for decoding the byte content.
+        """
+        self._charset = value
+
+    @charset.setter
+    def charset_encoding(self, value: str) -> None:
+        """
+        Set the encoding to use for decoding the byte content.
+        """
+        self._charset = value
+
+    @charset.setter
+    def charset_encoding(self, value: str) -> None:
+        """
+       

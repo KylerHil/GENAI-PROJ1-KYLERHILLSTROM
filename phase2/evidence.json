@@ -1,0 +1,484 @@
+{
+  "method": "Targeted checks against pinned local httpx; no network calls. Not exhaustive and not user judgments.",
+  "httpx_source": "data/raw/httpx/httpx/__init__.py",
+  "cases": [
+    {
+      "id": "01_Response_is_success",
+      "checks": [
+        {
+          "input": "200 response",
+          "reference": {
+            "kind": "value",
+            "type": "bool",
+            "value": "True"
+          },
+          "generated": {
+            "kind": "exception",
+            "type": "RecursionError",
+            "message": "maximum recursion depth exceeded"
+          },
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "02__same_origin",
+      "checks": [
+        {
+          "input": "identical HTTPS origins",
+          "reference": {
+            "kind": "value",
+            "type": "bool",
+            "value": "True"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "bool",
+            "value": "False"
+          },
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "03__normalize_header_value",
+      "checks": [
+        {
+          "input": "string header",
+          "reference": {
+            "kind": "value",
+            "type": "bytes",
+            "value": "b'abc'"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "str",
+            "value": "'abc'"
+          },
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "04_Headers_get",
+      "checks": [
+        {
+          "input": "existing header",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'abc'"
+          },
+          "generated": {
+            "kind": "exception",
+            "type": "AttributeError",
+            "message": "'list' object has no attribute 'get'"
+          },
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "05_Response_charset_encoding",
+      "checks": [
+        {
+          "input": "explicit charset",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'utf-8'"
+          },
+          "generated": {
+            "kind": "exception",
+            "type": "AttributeError",
+            "message": "'Response' object has no attribute '_charset'"
+          },
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "06__guess_content_type",
+      "checks": [
+        {
+          "input": "text filename",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'text/plain'"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "NoneType",
+            "value": "None"
+          },
+          "matches": false
+        },
+        {
+          "input": "no filename",
+          "reference": {
+            "kind": "value",
+            "type": "NoneType",
+            "value": "None"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "NoneType",
+            "value": "None"
+          },
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "07_URL_join",
+      "checks": [
+        {
+          "input": "relative URL",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'https://example.com/a/b'"
+          },
+          "generated": {
+            "kind": "exception",
+            "type": "NameError",
+            "message": "name 'kwargs' is not defined"
+          },
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "08_QueryParams_remove",
+      "checks": [
+        {
+          "input": "remove existing key",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'b=2'"
+          },
+          "generated": {
+            "kind": "exception",
+            "type": "UnboundLocalError",
+            "message": "cannot access local variable 'q' where it is not associated with a value"
+          },
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "09_primitive_value_to_str",
+      "checks": [
+        {
+          "input": "True",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'true'"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "str",
+            "value": "'True'"
+          },
+          "matches": false
+        },
+        {
+          "input": "False",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'false'"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "str",
+            "value": "'False'"
+          },
+          "matches": false
+        },
+        {
+          "input": "None",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "''"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "str",
+            "value": "'None'"
+          },
+          "matches": false
+        },
+        {
+          "input": "42",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'42'"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "str",
+            "value": "'42'"
+          },
+          "matches": true
+        },
+        {
+          "input": "'abc'",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'abc'"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "str",
+            "value": "'abc'"
+          },
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "10__is_https_redirect",
+      "checks": [],
+      "compile_error": "invalid syntax (10__is_https_redirect, line 50)"
+    },
+    {
+      "id": "11_Headers_items",
+      "checks": [
+        {
+          "input": "header items",
+          "reference": {
+            "kind": "value",
+            "type": "list",
+            "value": "[('x', 'abc')]"
+          },
+          "generated": {
+            "kind": "exception",
+            "type": "AttributeError",
+            "message": "'list' object has no attribute 'items'"
+          },
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "12_Response_encoding",
+      "checks": [
+        {
+          "input": "UTF-8 content",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'utf-8'"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "bytes",
+            "value": "b'abc'"
+          },
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "13_Response_links",
+      "checks": [
+        {
+          "input": "no Link header",
+          "reference": {
+            "kind": "value",
+            "type": "dict",
+            "value": "{}"
+          },
+          "generated": {
+            "kind": "exception",
+            "type": "AttributeError",
+            "message": "'Response' object has no attribute '_cookies'"
+          },
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "14_percent_encoded",
+      "checks": [
+        {
+          "input": "space, empty safe",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'a%20b'"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "str",
+            "value": "''"
+          },
+          "matches": false
+        },
+        {
+          "input": "slash safe",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'a%20b/c'"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "str",
+            "value": "'a b/c'"
+          },
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "15_Headers___getitem__",
+      "checks": [
+        {
+          "input": "existing header",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'abc'"
+          },
+          "generated": {
+            "kind": "exception",
+            "type": "NameError",
+            "message": "name 'headers' is not defined"
+          },
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "16_URLPattern_priority",
+      "checks": [
+        {
+          "input": "HTTPS pattern",
+          "reference": {
+            "kind": "value",
+            "type": "tuple",
+            "value": "(1, -11, -5)"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "NoneType",
+            "value": "None"
+          },
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "17_validate_path",
+      "checks": [
+        {
+          "input": "invalid absolute path",
+          "reference": {
+            "kind": "exception",
+            "type": "InvalidURL",
+            "message": "For absolute URLs, path must be empty or begin with '/'"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "NoneType",
+            "value": "None"
+          },
+          "matches": false
+        },
+        {
+          "input": "valid absolute path",
+          "reference": {
+            "kind": "value",
+            "type": "NoneType",
+            "value": "None"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "NoneType",
+            "value": "None"
+          },
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "18_normalize_path",
+      "checks": [
+        {
+          "input": "dot segments",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'/b'"
+          },
+          "generated": {
+            "kind": "value",
+            "type": "NoneType",
+            "value": "None"
+          },
+          "matches": false
+        },
+        {
+          "input": "trailing slash",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'/a/'"
+          },
+          "generated": {
+            "kind": "exception",
+            "type": "InvalidURL",
+            "message": "Invalid URLs, path must be empty or end with '/'"
+          },
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "19_BaseClient__redirect_method",
+      "checks": [
+        {
+          "input": "POST with 302",
+          "reference": {
+            "kind": "value",
+            "type": "str",
+            "value": "'GET'"
+          },
+          "generated": {
+            "kind": "exception",
+            "type": "RecursionError",
+            "message": "maximum recursion depth exceeded"
+          },
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "20_peek_filelike_length",
+      "checks": [
+        {
+          "input": "three-byte stream",
+          "reference": {
+            "kind": "value",
+            "type": "int",
+            "value": "3"
+          },
+          "generated": {
+            "kind": "exception",
+            "type": "NameError",
+            "message": "name '_to_bytes' is not defined"
+          },
+          "matches": false
+        }
+      ]
+    }
+  ]
+}

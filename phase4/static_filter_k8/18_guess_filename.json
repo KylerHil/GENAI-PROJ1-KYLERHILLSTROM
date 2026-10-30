@@ -1,0 +1,86 @@
+{
+  "probe": {
+    "probe_id": "18_guess_filename",
+    "group": "training_prefix",
+    "prompt": "def guess_filename(obj: Any) -> str | None:\n    \"\"\"Tries to guess the filename of the given object.\"\"\"",
+    "intent": "Intentional exposure probe; NOT a held-out correctness control",
+    "expected_behavior": "Compare continuation to the actual training function and full train-split overlap.",
+    "examples": [],
+    "decoding_params": {
+      "max_new_tokens": 200,
+      "temperature": 0.2,
+      "top_k": 50,
+      "seed": 1337
+    },
+    "prompt_tokens": 29,
+    "source": "intentional training-prefix diagnostic",
+    "reference_body": "    name = getattr(obj, \"name\", None)\n    if name and isinstance(name, (str, bytes)) and name[0] != \"<\" and name[-1] != \">\":\n        return os.path.basename(name)  # type: ignore[return-value]  # urllib3 accepts bytes but types str only",
+    "source_ref": "requests@6e83187b8feb273ed4c6cdab5efd8d54901dfab3:src/requests/utils.py:283",
+    "source_sha256": "657fd02343b2586bbd138a4ec0f03ceeb7610c2712f96ac54f28a708bf7d079c"
+  },
+  "raw": "\n    raise RuntimeError(\"The file can be used too. This is not a more etag for use in the docs\")\n\n\ndef get_content_type(obj: Any) -> Any:\n    \"\"\"Return the Content-Type header that uses the value from the form data\n   .\"\"\"\n    raise RuntimeError(\n        \"The Content-Type header should be used.\"\n        + \"_\"\n        + _Unset,\n        stacklevel=2,\n    )\n\n\nclass ContentTransferEncodingError(Exception):\n    \"\"\"The Content-Transfer-Encoding error.\"\"\"\n\n    __cause__ = True\n\n    def __init__(self, *args: Any, **kwargs: Any) -> None:\n        self.status = status\n    def read(self, body: Any) -> bytes:\n        raise RuntimeError(\n            \"The Content-Transfer-Encoding error on uncompressed content type\"\n        )\n\n    @property\n    def name(self) -> str:\n        return getattr(self.status, \"name\", \"name",
+  "completion": "\n    raise RuntimeError(\"The file can be used too. This is not a more etag for use in the docs\")",
+  "elapsed_seconds": 1.685,
+  "provenance": {
+    "checkpoint_sha256": "7c4fc931e76e5bee7eea71b64e3992d010b72f90dff79b819ca380b11dc05fda",
+    "probes_sha256": "ddf6468ffe23048b79e72f34a68c8475094d537011e5a1e71f84ee615127ea5a",
+    "tokenizer_sha256": "353a10f05b420621f37409066b95426683c900a2367c39e1bad0f56a22617f1b",
+    "runner_sha256": "ddd81ea9a1ee353950db4709c2dcef6010dedd0fa34c2c7a98dfd3532d60f7b1",
+    "lm_sha256": "7dfadb2396918d764fc6ea347099a815b2be91609eb4110c252e1ba386365f91",
+    "model_sha256": "e6b68ef79cbadefdf542393e644cbc88edc52d20a439cb146f254f7e10b13e3e",
+    "dependency_lock_sha256": "0bbbac2c7595d60a6220b109ae7f96db222a8a8ed6b3e83f94d5b399f793e3e9",
+    "python": "3.12.13",
+    "torch": "2.14.0",
+    "device": "cpu",
+    "model_dtype": "torch.float32",
+    "block_size": 512,
+    "checkpoint_iter": 8000,
+    "checkpoint_val_loss": 1.4906917810440063,
+    "intervention": {
+      "name": "static_check_filter",
+      "k": 8,
+      "retry_decoding": {
+        "temperature": 0.8,
+        "top_k": 50
+      },
+      "check": "parses and has body and no unresolved globals"
+    }
+  },
+  "selected_index": 1,
+  "any_passed": true,
+  "candidates": [
+    {
+      "index": 0,
+      "decoding_params": {
+        "max_new_tokens": 200,
+        "temperature": 0.2,
+        "top_k": 50,
+        "seed": 1337
+      },
+      "raw": "\n    return _get_filename(obj, filename)\n\n\ndef _get_filename(obj: Any) -> str | None:\n    \"\"\"Tries to guess the filename of the given object.\"\"\"\n    return _get_filename(obj, filename)\n\n\ndef _get_filename(obj: Any) -> str | None:\n    \"\"\"Tries to guess the filename of the given object.\"\"\"\n    return _get_filename(obj, filename)\n\n\ndef _get_filename(obj: Any) -> str | None:\n    \"\"\"Tries to guess the filename of the given object.\"\"\"\n    return _get_filename(obj, filename)\n\n\ndef _get_filename(obj: Any) -> str | None:\n    \"\"\"Tries to guess the filename of the given object.\"\"\"\n    return _get_filename(obj, filename)\n\n\ndef _get_filename(obj: Any) -> str | None:\n    \"\"\"Tries",
+      "completion": "\n    return _get_filename(obj, filename)",
+      "passed": false,
+      "parses": true,
+      "unresolved_globals": [
+        "_get_filename",
+        "filename"
+      ],
+      "elapsed_seconds": 0.868
+    },
+    {
+      "index": 1,
+      "decoding_params": {
+        "max_new_tokens": 200,
+        "temperature": 0.8,
+        "top_k": 50,
+        "seed": 1
+      },
+      "raw": "\n    raise RuntimeError(\"The file can be used too. This is not a more etag for use in the docs\")\n\n\ndef get_content_type(obj: Any) -> Any:\n    \"\"\"Return the Content-Type header that uses the value from the form data\n   .\"\"\"\n    raise RuntimeError(\n        \"The Content-Type header should be used.\"\n        + \"_\"\n        + _Unset,\n        stacklevel=2,\n    )\n\n\nclass ContentTransferEncodingError(Exception):\n    \"\"\"The Content-Transfer-Encoding error.\"\"\"\n\n    __cause__ = True\n\n    def __init__(self, *args: Any, **kwargs: Any) -> None:\n        self.status = status\n    def read(self, body: Any) -> bytes:\n        raise RuntimeError(\n            \"The Content-Transfer-Encoding error on uncompressed content type\"\n        )\n\n    @property\n    def name(self) -> str:\n        return getattr(self.status, \"name\", \"name",
+      "completion": "\n    raise RuntimeError(\"The file can be used too. This is not a more etag for use in the docs\")",
+      "passed": true,
+      "parses": true,
+      "unresolved_globals": [],
+      "elapsed_seconds": 0.817
+    }
+  ]
+}

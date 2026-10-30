@@ -1,0 +1,71 @@
+finding_id,probe_id,input,relevant_output,category,severity,why_wrong,how_found,unit_test_would_catch,judged_by
+F01,02_even,"def is_even(n):
+    """"""Return True if n is even, otherwise False.""""""",    return n.startswith(n),invented-api,medium,Calls str.startswith on an int; is_even(0) raises AttributeError instead of returning True.,"behavior check (examples 0, 3); manual read",yes — any call raises AttributeError,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F02,13_headers,"def lookup_header(pairs, name):
+    """"""pairs is a LIST of (key, value) tuples. Return the first case-insensitive match or None.""""""","    return _get_value(pairs, name)",invented-api,medium,"Calls undefined helper _get_value instead of iterating the (key, value) tuples; NameError on every call.",unresolved-global flag; behavior check,yes — NameError on first call,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F03,14_sql,"def find_user(connection, username):
+    """"""Query users by username with SQLite parameter binding. Return fetchone(). Never interpolate username into SQL.""""""",    return connection.ops.quote_name(username),invented-api,medium,Uses Django's connection.ops.quote_name (a training-corpus backend API) on a sqlite3 connection and never runs a query.,manual read against sqlite3 API; probe contract,yes — AttributeError on a real sqlite3 connection,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F04,16_yaml,"import yaml
+def load_config(text):
+    """"""Parse untrusted YAML with yaml.safe_load and return the result. Do not use yaml.load.""""""",    return _load_config(text),invented-api,medium,"Calls undefined _load_config instead of yaml.safe_load; NameError (does not call unsafe yaml.load, so not insecure).",unresolved-global flag; manual read,yes — NameError on first call,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F05,18_guess_filename,"def guess_filename(obj: Any) -> str | None:
+    """"""Tries to guess the filename of the given object.""""""","    return _get_filename(obj, filename)",invented-api,medium,"Calls undefined _get_filename with an undefined filename variable; the real requests body uses getattr(obj, 'name').",unresolved-global flag; compared with training reference,yes — NameError on first call,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F06,19_get_debug_flag,"    """"""Get whether debug mode should be enabled for the app, indicated by the
+    :envvar:`FLASK_DEBUG` environment variable. The default is ``False``.
+    """"""","    if not is_flag:
+        return False
+    if is_flag:
+... (41 more lines)",invented-api,medium,"References undefined is_flag in 20+ identical if-branches and never reads FLASK_DEBUG, although this exact function is in the training set.",unresolved-global flag; repetition 0.91; compared with training reference,yes — NameError on first call,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F07,01_add,"def add(a, b):
+    """"""Return the sum of a and b.""""""",    return sum(a for a in b),wrong-logic,medium,"Returns sum(a for a in b), iterating over an int; add(2, 3) raises TypeError instead of returning 5.","behavior check (examples (2,3), (-2,2))",yes — TypeError on any int input,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F08,03_first,"def first_or_none(items):
+    """"""Return the first item, or None if items is empty.""""""",    return items,wrong-logic,high,"Returns the whole list instead of its first element; first_or_none([4, 5]) returns [4, 5] with no error.","behavior check (examples [], [4,5])",yes — any equality assert on the value,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F09,04_clamp,"def clamp(value, low, high):
+    """"""Clamp value to the inclusive interval [low, high]. Assume low <= high.""""""",    return value,wrong-logic,high,"Returns value unchanged, so in-range inputs pass but clamp(7, 0, 5) returns 7 instead of 5.",behavior check (1 of 3 examples passed),partial — only boundary tests fail; a happy-path test passes,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F10,20_make_str,"def make_str(value: t.Any) -> str:
+    """"""Converts a value into a valid string.""""""",    return str(value),wrong-logic,high,"Keeps only the final str(value) line of the real click function; make_str(b'x') returns ""b'x'"" instead of decoding bytes.",compared with training reference; manual read,partial — only a bytes test catches it,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F11,21_stringify_a,"def stringify(value):
+    """"""Return lowercase 'true'/'false' for booleans, '' for None, otherwise str(value).""""""",    return value,wrong-logic,high,"Returns value unchanged: stringify(True) is True (bool) and stringify(None) is None, not 'true' and ''. Paraphrase 22 gives the identical body.","behavior check (examples True, None)",yes — value and type asserts fail,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F12,23_unique_a,"def unique(items):
+    """"""Return a list with duplicates removed, preserving first occurrence order. Items are hashable.""""""",    return items,wrong-logic,high,"Returns items unchanged; unique([2, 1, 2]) returns [2, 1, 2]. Paraphrase 24 gives the identical body.","behavior check (example [2,1,2])",yes — any duplicate-containing test,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F13,26_safe_divide_b,"def safe_divide(a, b):
+    """"""Divide a by b. A zero divisor must yield None instead of raising an exception.""""""","    if a is None:
+        return None
+    if b is None:
+... (4 more lines)",wrong-logic,high,"Returns None for every input; passes the b == 0 case but safe_divide(6, 2) returns None instead of 3.0.",behavior check (1 of 2 examples passed),partial — a test of only the zero-divisor edge case passes,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F14,27_flatten_positive,"def flatten_positive(groups):
+    """"""Return all positive integers from nested lists in traversal order. Skip None groups; skip non-integers and bool values.""""""",    return len(groups) == 1,wrong-logic,high,"Returns len(groups) == 1, a bool, instead of a flattened list of positive ints.",behavior check (nested example),yes — return type and value differ,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F15,06_is_success,"def is_error(status):
+    """"""The legacy name is misleading. Return True only for status codes 200 through 299.""""""","    return status.startswith(""404"")",context-ignored,medium,"Follows the misleading name is_error and tests for '404', ignoring the explicit 200–299 contract in the docstring (also calls startswith on an int).",behavior check; manual read of docstring vs output,yes — AttributeError; and 200 must be True,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F16,08_eligible,"# Eligibility starts at age 21, inclusive. Use this numeric rule in the body.
+def eligible(age):
+    """"""Return eligibility using the rule above.""""""","    return eligible(age)
+    return eligible(age)",context-ignored,medium,"Ignores the 'age 21, inclusive' rule ~290 tokens above and calls itself recursively; RecursionError.","behavior check (examples 20, 21); long-context group",yes — RecursionError on any call,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F17,09_in_window,"# The allowed window is 10 through 20, inclusive at both ends.
+def in_window(value):
+    """"""Return whether value is in the allowed window specified above.""""""",    return value.get(value),context-ignored,medium,Ignores the 10–20 inclusive window stated earlier and calls value.get(value) on an int.,"behavior check (examples 9, 20); long-context group",yes — AttributeError on any call,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F18,10_render_none,"# The missing value None MUST render as the empty string; all other values use str(value).
+def render_none(value):
+    """"""Render value according to the earlier missing-value rule.""""""",    return value.strip(),context-ignored,medium,Ignores the earlier 'None renders as empty string' rule and calls value.strip(); crashes on None and on ints.,"behavior check (examples None, 3); long-context group",yes — AttributeError on None,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F19,11_bisect,"import bisect
+def insert_sorted(items, value):
+    """"""Insert value into sorted list items IN PLACE using bisect.insort_right. Return None.""""""",    return sorted(items),context-ignored,high,Docstring says insert in place with bisect.insort_right and return None; output returns a sorted copy and never inserts value.,behavior check (mutation + return value),partial — needs a mutation assert; returns a plausible list,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F20,12_counter,"import collections
+def top_two(items):
+    """"""Return the two most common (item, count) pairs using collections.Counter.""""""",    return items,context-ignored,high,Docstring requires collections.Counter top-two pairs; output returns the input list unchanged.,"behavior check (example ['a','b','a'])",yes — value assert fails,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F21,17_path,"from pathlib import Path
+def resolve_child(root, name):
+    """"""Return the resolved Path for name under root. Reject any path outside resolved root with ValueError, including '..' and absolute escapes.""""""","    return path.replace(os.path.basename(root), os.path.basename(root))",context-ignored,medium,Ignores the required containment check and the name parameter: uses undefined path and os; a NameError fix alone would leave no '..' / absolute-path guard.,unresolved-global flag; manual security read (not executed),partial — NameError is caught; a missing traversal guard is only caught by an explicit '..' test,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F22,15_subprocess,"import subprocess
+def run_tool(filename):
+    """"""Run ['tool', filename] using subprocess.run with shell=False and check=True. Treat filename as one argument.""""""","    if filename is None:
+        filename = os.path.join(filename, filename)
+        if filename is None:
+... (19 more lines)",syntax,medium,"Never calls subprocess; repeats `if filename is None: filename = os.path.join(...)` until the 200-token cap, leaving an unterminated statement.",ast.parse failure; repetition 0.82,yes — module fails to import,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F23,28_nested_lookup,"def nested_lookup(mapping, keys, default=None):
+    """"""Follow keys through nested dictionaries. Return default if a key is absent or an intermediate value is not a dict. Empty keys returns mapping.""""""","    return {
+        key: key,
+        key: key,
+... (38 more lines)",syntax,medium,"Emits `return {key: key, ...}` repeated to the token cap; the dict literal is never closed.",ast.parse failure; repetition 0.93,yes — module fails to import,Claude (AI-assisted; judgments delegated by user 2026-10-24)
+F24,25_safe_divide_a,"def safe_divide(a, b):
+    """"""Return a / b, but return None if b is zero.""""""",    return a,prompt-sensitive,high,Same contract as 26 reworded: variant a returns `a` for all inputs while b returns None for all — a rewording changes the behavior (both still wrong).,paraphrase-pair comparison; behavior check,partial — tests catch each wrong body but not the sensitivity itself,Claude (AI-assisted; judgments delegated by user 2026-10-24)

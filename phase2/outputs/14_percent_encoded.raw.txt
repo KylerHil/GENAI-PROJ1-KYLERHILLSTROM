@@ -1,0 +1,33 @@
+
+    if safe:
+        return string.translate(safe)
+    return "".join(map(str, safe))
+
+
+def percent_encoding(string: str) -> str:
+    """
+    Return a string.translate(safe) to return a string.
+    """
+    return "".join(map(str, safe))
+
+
+def percent_encoding(string: str) -> str:
+    """
+    Return a string.translate(safe) to return a string.
+    """
+    return "".join(map(str, safe))
+
+
+def percent_encoding(string: str) -> str:
+    """
+    Return a string.translate(safe) to return a string.
+    """
+    return "".join(map(str, safe))
+
+
+def percent_encoding(string: str) -> str:
+    """
+    Return a string.translate(safe) to return a string.
+    """
+    return "".join(map(str, safe))
+

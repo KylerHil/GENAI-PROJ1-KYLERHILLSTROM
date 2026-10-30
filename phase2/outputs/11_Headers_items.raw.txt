@@ -1,0 +1,31 @@
+
+        return self._list.items()
+
+    def items(self) -> typing.Iterable[tuple[bytes, str]]:
+        """
+        Return a list of items from the given values.
+        """
+        return self._list.items()
+
+    def items(self) -> typing.Iterable[tuple[bytes, str]]:
+        """
+        Return a list of items from the given values.
+        """
+        return self._list.items()
+
+    def items(self) -> typing.Iterable[tuple[bytes, str]]:
+        """
+        Return a list of items from the given values.
+        """
+        return self._list.items()
+
+    def items(self) -> typing.Iterable[tuple[bytes, str]]:
+        """
+        Return a list of items from the given values.
+        """
+        return self._list.items()
+
+    def items(self) -> typing.Iterable[tuple[bytes, str]]:
+        """
+        Return a list of items from the given values.
+        """

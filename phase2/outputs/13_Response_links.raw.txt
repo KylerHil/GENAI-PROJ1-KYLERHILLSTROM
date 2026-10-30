@@ -1,0 +1,47 @@
+
+        return self._cookies
+
+    @property
+    def cookies(self) -> dict[str, str]:
+        """
+        Return the parsed cookies.
+
+        This is a dictionary of cookies.
+        """
+        return self._cookies
+
+    @property
+    def cookies(self) -> dict[str, str]:
+        """
+        Return the parsed cookies.
+
+        This is a dictionary of cookies.
+        """
+        return self._cookies
+
+    @property
+    def cookies(self) -> dict[str, str]:
+        """
+        Return the parsed cookies.
+
+        This is a dictionary of cookies.
+        """
+        return self._cookies
+
+    @property
+    def cookies(self) -> dict[str, str]:
+        """
+        Return the parsed cookies.
+
+        This is a dictionary of cookies.
+        """
+        return self._cookies
+
+    @property
+    def cookies(self) -> dict[str, str]:
+        """
+        Return the parsed cookies.
+
+        This is a dictionary of cookies.
+        """
+        return self._cookies
